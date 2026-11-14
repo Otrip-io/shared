@@ -35,7 +35,7 @@ export const TRIP_TYPE = {
   EXPENSE: 'expense',
   LIST: 'list',
   DOCS: 'docs',
-  /** A club — see `constants/clubs.ts`. Never public; hidden from builds without the clubs capability. */
+  /** A club — see `constants/clubs.ts`. Public (listed) or Private, like a trip (2026-11-11); hidden from builds without the clubs capability. */
   CLUB: 'club',
   /**
    * A group ride (2026-10-03): a private space whose whole screen is the live
