@@ -18,5 +18,6 @@ __exportStar(require("./patterns"), exports);
 __exportStar(require("./reserved-usernames"), exports);
 __exportStar(require("./club-links"), exports);
 __exportStar(require("./events"), exports);
+__exportStar(require("./emoji"), exports);
 __exportStar(require("./content"), exports);
 __exportStar(require("./community"), exports);

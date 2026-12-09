@@ -19,8 +19,8 @@ exports.CLUB_HANDLE_HOLD_DAYS = 30;
 exports.MAX_CLUB_INTERESTS = 3;
 exports.MAX_CLUB_MODERATORS = 20;
 exports.MAX_CLUB_TREASURERS = 3;
-/** Join questions — trips and clubs alike. */
-exports.MAX_JOIN_QUESTIONS = 3;
+/** Join questions — events, trips and clubs alike, the same on every plan (user, 2026-12-08). The lengths are a trip's and a club's; an event's are in `events.ts`. */
+exports.MAX_JOIN_QUESTIONS = 5;
 exports.JOIN_QUESTION_MAX_LENGTH = 120;
 exports.JOIN_ANSWER_MAX_LENGTH = 200;
 /** Clubs a person may run as admin, per plan (admin-overridable server side). */
