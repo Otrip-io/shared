@@ -11,7 +11,7 @@ export const COMMUNITY_POST_KINDS = ['question', 'update'] as const;
 export type CommunityPostKind = (typeof COMMUNITY_POST_KINDS)[number];
 
 /** The composer's topic pills, in their order on screen. */
-export const COMMUNITY_TOPICS = ['visa_borders', 'transport', 'roads_weather', 'safety', 'money', 'stay', 'food', 'events'] as const;
+export const COMMUNITY_TOPICS = ['visa_borders', 'transport', 'roads_weather', 'safety', 'money', 'phone_internet', 'stay', 'food', 'things_to_do', 'events'] as const;
 export type CommunityTopic = (typeof COMMUNITY_TOPICS)[number];
 
 /** Report reasons, in their order on the Report sheet. `threat` skips helpers and goes straight to staff. */

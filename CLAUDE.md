@@ -10,7 +10,7 @@ bun install && bun run build    # compile src/ → dist/
 
 ## Modules
 
-`constants/`, `errors/`, `messages/`, `validation/` — values/types needed by both backend AND frontend.
+`constants/`, `date/`, `errors/`, `messages/`, `validation/` — values/types needed by both backend AND frontend.
 
 ## Rules
 
@@ -22,6 +22,4 @@ bun install && bun run build    # compile src/ → dist/
 ## After Any Change
 
 1. `bun run build` — clean compile
-2. `cd ../api-service && bunx tsc --noEmit`
-3. `cd ../web-app && bunx tsc -b`
-4. `cd ../admin-panel && bunx tsc --noEmit`
+2. Type-check the users of what you changed, one at a time: `api-service` (`bunx tsc --noEmit`), `mobile-app` (`bunx tsc --noEmit`), `admin-panel` (`bunx tsc -b`)

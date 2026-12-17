@@ -11,7 +11,7 @@ exports.COMMUNITY_VOTE_VALUES = exports.COMMUNITY_RULES_VERSION = exports.COMMUN
 /** A post asks something or tells something. */
 exports.COMMUNITY_POST_KINDS = ['question', 'update'];
 /** The composer's topic pills, in their order on screen. */
-exports.COMMUNITY_TOPICS = ['visa_borders', 'transport', 'roads_weather', 'safety', 'money', 'stay', 'food', 'events'];
+exports.COMMUNITY_TOPICS = ['visa_borders', 'transport', 'roads_weather', 'safety', 'money', 'phone_internet', 'stay', 'food', 'things_to_do', 'events'];
 /** Report reasons, in their order on the Report sheet. `threat` skips helpers and goes straight to staff. */
 exports.COMMUNITY_REPORT_REASONS = ['hate', 'sexual', 'threat', 'spam', 'wrong_info', 'not_travel', 'other'];
 /** Characters in one post or reply (the composer's 500/500 counter). */

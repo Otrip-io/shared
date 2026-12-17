@@ -9,7 +9,7 @@
 export declare const COMMUNITY_POST_KINDS: readonly ["question", "update"];
 export type CommunityPostKind = (typeof COMMUNITY_POST_KINDS)[number];
 /** The composer's topic pills, in their order on screen. */
-export declare const COMMUNITY_TOPICS: readonly ["visa_borders", "transport", "roads_weather", "safety", "money", "stay", "food", "events"];
+export declare const COMMUNITY_TOPICS: readonly ["visa_borders", "transport", "roads_weather", "safety", "money", "phone_internet", "stay", "food", "things_to_do", "events"];
 export type CommunityTopic = (typeof COMMUNITY_TOPICS)[number];
 /** Report reasons, in their order on the Report sheet. `threat` skips helpers and goes straight to staff. */
 export declare const COMMUNITY_REPORT_REASONS: readonly ["hate", "sexual", "threat", "spam", "wrong_info", "not_travel", "other"];
