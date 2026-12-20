@@ -5,3 +5,4 @@ export * from './events';
 export * from './emoji';
 export * from './content';
 export * from './community';
+export * from './handle-from-name';

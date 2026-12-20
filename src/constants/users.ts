@@ -30,3 +30,16 @@ export const SOCIAL_PROVIDERS = {
 } as const;
 
 export type SocialProvider = (typeof SOCIAL_PROVIDERS)[keyof typeof SOCIAL_PROVIDERS];
+
+/**
+ * What a new person says brought them to Otrip, asked once on the last sign-up
+ * step: plan a trip, start a club, or just look around. Accounts made before
+ * the question, or through an invite link (which skips it), have none.
+ */
+export const SIGNUP_INTENTS = {
+  TRIP: 'trip',
+  CLUB: 'club',
+  LOOKING: 'looking',
+} as const;
+
+export type SignupIntent = (typeof SIGNUP_INTENTS)[keyof typeof SIGNUP_INTENTS];

@@ -21,3 +21,4 @@ __exportStar(require("./events"), exports);
 __exportStar(require("./emoji"), exports);
 __exportStar(require("./content"), exports);
 __exportStar(require("./community"), exports);
+__exportStar(require("./handle-from-name"), exports);
